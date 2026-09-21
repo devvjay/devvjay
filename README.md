@@ -24,10 +24,6 @@
 - Built using Python & TensorFlow  
 - Trained CNN model for gesture recognition  
 
-### 🔹 Movie Website (Ongoing 🚧)
-- Building a dynamic movie browsing platform  
-- Focused on UI and real-time data integration  
-
 ---
 
 # 📊 GitHub Stats:
