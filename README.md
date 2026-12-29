@@ -1,57 +1,49 @@
-# 💫 About Me:
-🚀 Computer Engineering student passionate about building real-world tech  
-🎬 Currently working on a Movie Website  
-🧠 Strong interest in Software Development, IoT & AI  
-⚡ Love solving problems and building useful tools  
+# Jay | Developer
+
+Computer Engineering student building software, exploring AI, and experimenting with ideas that solve real-world problems.
+
+Interested in the intersection of software engineering, intelligent systems, and developer tooling.
 
 ---
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
+### Tech Stack
+
+**Languages**
+
+
+
+\
+
+
+**Interests**
+
+Software Development · Artificial Intelligence · Machine Learning · IoT · Automation · Developer Tools
 
 ---
 
-# 🚀 Featured Projects:
+### GitHub Activity
 
-### 🔹 CSV to TIDAL Playlist Converter
-- CLI-based Python tool using OAuth authentication  
-- Converts CSV data into TIDAL playlists with smart track matching  
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=devvjay&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=devvjay\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true)" height="165" />   \<img src="[https://nirzak-streak-stats.vercel.app/?user=devvjay&theme=github-dark-blue&hide_border=true](https://nirzak-streak-stats.vercel.app/?user=devvjay\&theme=github-dark-blue\&hide_border=true)" height="165" /> \</p>
 
-### 🔹 Guestra – Real-time Hand Gesture Transcriber
-- Built using Python & TensorFlow  
-- Trained CNN model for gesture recognition  
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=devvjay&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=devvjay\&layout=compact\&theme=github_dark\&hide_border=true)" /> \</p>
 
 ---
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=devvjay&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
+### Beyond the Code
 
-![](https://nirzak-streak-stats.vercel.app/?user=devvjay&theme=dark&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=devvjay&theme=dark&hide_border=true&layout=compact)
-
----
-
-# 🏆 Achievements:
-🏅 Selected as Diploma Engineer Trainee (DET) at Larsen & Toubro  
-🥈 Secured 2nd Rank at Project Competition (JSPM)  
+- Building projects and experimenting with new technologies.
+- Exploring AI-powered applications and automation.
+- Learning through experimentation, problem-solving, and open source.
 
 ---
 
-# 🎯 Interests:
-- Software Development  
-- Open Source Contribution  
-- IoT & Smart Systems  
-- AI & Machine Learning  
-- CLI Tool Development  
+### Connect
+
+\
+
 
 ---
 
-# 📫 Connect with Me:
-📧 Email: devp.jayy@gmail.com  
-🔗 GitHub: https://github.com/devvjay  
-
----
+\<p align="center">
+&#x20; \<i>Building. Breaking. Learning. Repeating.\</i>
+\</p>
