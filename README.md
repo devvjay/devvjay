@@ -1,49 +1,41 @@
-# Jay | Developer
+# Jay
 
-Computer Engineering student building software, exploring AI, and experimenting with ideas that solve real-world problems.
+Computer Engineering Student · Developer
 
-Interested in the intersection of software engineering, intelligent systems, and developer tooling.
-
----
-
-### Tech Stack
-
-**Languages**
-
-
-
-\
-
-
-**Interests**
-
-Software Development · Artificial Intelligence · Machine Learning · IoT · Automation · Developer Tools
+Building real-world tech and exploring software development, IoT & AI.
 
 ---
 
-### GitHub Activity
+### 💻 Tech Stack
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=devvjay&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=devvjay\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true)" height="165" />   \<img src="[https://nirzak-streak-stats.vercel.app/?user=devvjay&theme=github-dark-blue&hide_border=true](https://nirzak-streak-stats.vercel.app/?user=devvjay\&theme=github-dark-blue\&hide_border=true)" height="165" /> \</p>
+![C](https://img.shields.io/badge/C-181818?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-181818?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-181818?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-181818?style=flat-square&logo=python&logoColor=white)
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=devvjay&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=devvjay\&layout=compact\&theme=github_dark\&hide_border=true)" /> \</p>
+### ⚡ Interests
 
----
-
-### Beyond the Code
-
-- Building projects and experimenting with new technologies.
-- Exploring AI-powered applications and automation.
-- Learning through experimentation, problem-solving, and open source.
-
----
-
-### Connect
-
-\
-
+![Software Development](https://img.shields.io/badge/Software_Development-181818?style=flat-square)
+![Open Source](https://img.shields.io/badge/Open_Source-181818?style=flat-square)
+![IoT](https://img.shields.io/badge/IoT-181818?style=flat-square)
+![AI & ML](https://img.shields.io/badge/AI_%26_ML-181818?style=flat-square)
+![CLI Tools](https://img.shields.io/badge/CLI_Tools-181818?style=flat-square)
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building. Breaking. Learning. Repeating.\</i>
-\</p>
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=devvjay&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true)
+
+![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=devvjay&theme=github-dark-blue&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=devvjay&theme=github_dark&hide_border=true&layout=compact)
+
+---
+
+### 📫 Connect
+
+[![Email](https://img.shields.io/badge/Email-181818?style=flat-square&logo=gmail&logoColor=white)](mailto:devp.jayy@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181818?style=flat-square&logo=github&logoColor=white)](https://github.com/devvjay)
+
+<p align="center"><i>Building useful things, one project at a time.</i></p>
