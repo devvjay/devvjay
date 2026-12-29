@@ -2,7 +2,7 @@
 
 Computer Engineering Student · Developer
 
-Building real-world tech and exploring software development, IoT & AI.
+Building real-world tech and exploring FOSS , Trading Algos , AI/ML , IOT and More.
 
 ---
 
