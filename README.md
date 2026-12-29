@@ -25,17 +25,18 @@ Building real-world tech and exploring software development, IoT & AI.
 
 ### 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=devvjay&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=devvjay&show_icons=true&theme=github_dark&hide_border=true)
 
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=devvjay&theme=github-dark-blue&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=devvjay&layout=compact&theme=github_dark&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=devvjay&theme=github_dark&hide_border=true&layout=compact)
+![GitHub Streak](https://streak-stats.demolab.com?user=devvjay&theme=github-dark-blue&hide_border=true)
 
 ---
 
 ### 📫 Connect
 
-[![Email](https://img.shields.io/badge/Email-181818?style=flat-square&logo=gmail&logoColor=white)](mailto:devp.jayy@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181818?style=flat-square&logo=github&logoColor=white)](https://github.com/devvjay)
+[![Discord](https://img.shields.io/badge/Discord-181818?style=flat-square&logo=discord&logoColor=5865F2)](https://discord.com/users/1586791526955090055)
+[![Email](https://img.shields.io/badge/Email-181818?style=flat-square&logo=gmail&logoColor=white)](mailto:devp.jayy@gmail.com)
 
 <p align="center"><i>Building useful things, one project at a time.</i></p>
