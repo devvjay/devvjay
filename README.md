@@ -25,10 +25,6 @@ Building real-world tech and exploring software development, IoT & AI.
 
 ### 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=devvjay&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=devvjay&layout=compact&theme=github_dark&hide_border=true)
-
 ![GitHub Streak](https://streak-stats.demolab.com?user=devvjay&theme=github-dark-blue&hide_border=true)
 
 ---
